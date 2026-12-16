@@ -9,8 +9,8 @@ table{border-collapse:collapse;width:100%} td,th{border:1px solid #ccc;padding:.
 @media (prefers-color-scheme:dark){body{background:#141218;color:#e6e0e9} small{color:#aaa} td,th{border-color:#444}}
 </style></head><body>
 <h1>Política de privacidad de Gato Deporte</h1>
-<p><small>Versión 2 · Actualizada el 03/12/2026</small></p>
-<p>Gato Deporte es una app de <b>Gato Dynamics</b> (Bogotá, Colombia). Esta política explica qué datos usa y qué pasa con ellos. En corto: <b>no tenemos servidores, no creamos cuentas y no vendemos datos</b>.</p>
+<p><small>Versión 3 · Actualizada el 16/12/2026</small></p>
+<p>Gato Deporte es una app de <b>Gato Dynamics</b> (Bogotá, Colombia). Esta política explica qué datos usa y qué pasa con ellos. En corto: <b>no pedimos cuentas ni datos personales y no vendemos datos</b>; solo guardamos lo que nos escribes en el buzón.</p>
 <h2>Datos que se quedan en tu celular</h2><ul>
 <li>preferencias de la app</li>
 <li>tus salidas grabadas o importadas (ruta GPS, tiempos y distancias), solo en tu celular</li>
@@ -19,17 +19,19 @@ table{border-collapse:collapse;width:100%} td,th{border:1px solid #ccc;padding:.
 <li>tu meta de la semana, tu racha y la hora de tus avisos (buen clima y resumen del domingo)</li>
 <li>la última zona del clima (redondeada a ~1 km) para el aviso de buen clima, sin seguirte en segundo plano</li>
 <li>qué compraste de Pro (solo el nombre del producto), para saber qué funciones mostrarte</li>
+<li>novedades del buzón que ya llegaron</li>
 </ul><p>Se guardan solo en tu celular. Si desinstalas la app, se borran. Si usas la opción de respaldo, el archivo queda donde tú lo elijas.</p>
 <h2>Lo que sale a internet</h2><p>Para algunas funciones la app consulta servicios públicos y gratuitos. Solo se envía lo necesario:</p><table><tr><th>Servicio</th><th>Para qué</th><th>Qué se envía</th></tr>
 <tr><td>OpenFreeMap (<a href="https://openfreemap.org">su privacidad</a>)</td><td>Mostrar el mapa de fondo de tus salidas</td><td>Solo las zonas del mapa que miras (como cualquier mapa en línea). Tu ruta, tus tiempos y tus datos NO se envían.</td></tr>
 <tr><td>MET Norway (yr.no) (<a href="https://www.met.no/en/About-us/privacy">su privacidad</a>)</td><td>Mostrar el clima de donde estás y anotar el clima al empezar cada salida</td><td>Solo tu posición redondeada a unos 1 km (2 decimales), sin tu ruta ni nada tuyo. Se guarda en caché en el celular.</td></tr>
 </table><p>Nosotros no recibimos ni guardamos esos datos.</p>
+<h2>Buzón de Gato Dynamics</h2><p>La app tiene un buzón con novedades nuestras y un chat para escribirnos. Funciona con Google Firebase (proyecto propio de Gato Dynamics, servidores de Google).</p><ul><li><b>Leer las novedades</b> no crea cuenta ni envía datos tuyos.</li><li><b>Avisos al celular</b>: Firebase Cloud Messaging le da al celular un identificador de avisos para que te lleguen las novedades y nuestras respuestas. Puedes quitar los avisos en los ajustes del celular.</li><li><b>Si nos escribes</b>, se crea un usuario anónimo (sin nombre, correo ni teléfono) y guardamos: lo que escribes, la app, su idioma y versión, y el identificador de avisos para responderte. Solo lo lee Gato Dynamics para contestarte y mejorar la app. No lo compartimos ni lo vendemos.</li><li>Puedes borrar tu conversación cuando quieras desde el buzón. Las conversaciones sin actividad se borran después de 12 meses.</li></ul>
 <h2>Permisos</h2><ul>
 <li><b>ACCESS_FINE_LOCATION</b>: Saber tu ubicación precisa para la función que la pide.</li>
 <li><b>ACCESS_COARSE_LOCATION</b>: Saber tu ubicación aproximada para calcular lo que se ve desde donde estás.</li>
 <li><b>FOREGROUND_SERVICE</b>: Seguir funcionando con la pantalla apagada mientras tú grabas (se ve un aviso fijo).</li>
 <li><b>FOREGROUND_SERVICE_LOCATION</b>: Seguir anotando tu recorrido mientras grabas una salida, aunque la app no esté en pantalla.</li>
-<li><b>POST_NOTIFICATIONS</b>: Mostrarte los avisos que tú activas.</li>
+<li><b>POST_NOTIFICATIONS</b>: Mostrarte los avisos que tú activas (buen clima, resumen del domingo, grabación en curso) y las novedades o respuestas del buzón.</li>
 <li><b>WAKE_LOCK</b>: Que el celular no se duerma mientras grabas.</li>
 <li><b>health.READ_EXERCISE</b>: Leer de Health Connect los entrenos que grabó tu reloj o anillo, solo cuando tú lo pides.</li>
 <li><b>health.READ_EXERCISE_ROUTES</b>: Leer la ruta de esos entrenos para dibujarla en el mapa.</li>
@@ -39,11 +41,11 @@ table{border-collapse:collapse;width:100%} td,th{border:1px solid #ccc;padding:.
 <li><b>BLUETOOTH_CONNECT</b>: Conectarse a los sensores Bluetooth que elegiste, solo mientras grabas o los pruebas.</li>
 <li><b>BLUETOOTH</b>: Lo mismo que el anterior en celulares con Android 11 o más viejo.</li>
 <li><b>BLUETOOTH_ADMIN</b>: Lo mismo que el anterior en celulares con Android 11 o más viejo.</li>
-<li><b>INTERNET</b>: Conectarse a los servicios públicos que se listan abajo.</li>
+<li><b>INTERNET</b>: Conectarse a internet para lo que se explica arriba.</li>
 </ul><p>Puedes negar o quitar cualquier permiso; solo deja de funcionar lo que lo necesita.</p>
 <h2>Compras y suscripciones</h2><p>La app es gratis y tiene funciones extra que se pagan dentro de la app. Los pagos, la prueba gratis y la renovación los maneja Google Play: nosotros no vemos tu tarjeta ni tus datos de pago. La app solo guarda en tu celular qué compraste, para saber qué mostrarte. Las suscripciones se renuevan solas hasta que las canceles en Google Play &gt; Pagos y suscripciones.</p>
 <h2>Niños</h2><p>La app no está dirigida a menores de 13 años ni recoge datos de ellos.</p>
-<h2>Tus derechos</h2><p>Como no guardamos datos tuyos, no hay nada que pedir, corregir o borrar de nuestro lado. Igual puedes escribirnos (Ley 1581 de 2012 de Colombia).</p>
+<h2>Tus derechos</h2><p>Puedes borrar tu conversación cuando quieras desde el buzón (menú ⋮ &gt; Borrar mi conversación) o pedirnos por correo que la borremos, corrijamos o te digamos qué tenemos (Ley 1581 de 2012 de Colombia).</p>
 <h2>Cambios</h2><p>Si esta política cambia, se publica aquí con una versión nueva.</p>
 <h2>Contacto</h2><p><a href="mailto:atocamilo@gmail.com">atocamilo@gmail.com</a></p>
 <p><small><a href="https://gatodynamics.github.io/">Gato Dynamics</a></small></p>
